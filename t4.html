@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Grid Tasks 31-40</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+    padding:20px;
+}
+
+section{
+    background:white;
+    margin:30px 0;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 8px rgba(0,0,0,.2);
+}
+
+h2{
+    margin-bottom:15px;
+}
+
+.box,.card,.product{
+    background:skyblue;
+    padding:30px;
+    text-align:center;
+    border-radius:5px;
+}
+
+/*---------------- Task 31 ----------------*/
+
+.grid31{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+}
+
+/*---------------- Task 32 ----------------*/
+
+.grid32{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+}
+
+/*---------------- Task 33 ----------------*/
+
+.grid33{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+}
+
+/*---------------- Task 34 ----------------*/
+
+.grid34{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+}
+
+/*---------------- Task 35 ----------------*/
+
+.grid35{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+
+    row-gap:20px;
+    column-gap:30px;
+
+    /* gap:20px; */
+}
+
+/*---------------- Task 36 ----------------*/
+
+.grid36{
+    display:grid;
+    grid-template-columns:200px 1fr 300px;
+    gap:10px;
+}
+
+/*---------------- Task 37 ----------------*/
+
+.grid37{
+    display:grid;
+    grid-template-columns:1fr 2fr 1fr 1fr;
+    gap:10px;
+}
+
+/*---------------- Task 38 ----------------*/
+
+.grid38{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    grid-template-rows:100px 150px 120px;
+    gap:10px;
+}
+
+/*---------------- Task 39 ----------------*/
+
+.grid39{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+}
+
+/*---------------- Task 40 ----------------*/
+
+.grid40{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+}
+
+/* Tablet */
+
+@media(max-width:768px){
+
+.grid40{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+/* Mobile */
+
+@media(max-width:480px){
+
+.grid40{
+    grid-template-columns:1fr;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- Task 31 -->
+
+<section>
+
+<h2>Task 31 - Basic Grid (3 × 2)</h2>
+
+<div class="grid31">
+
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+<div class="box">4</div>
+<div class="box">5</div>
+<div class="box">6</div>
+
+</div>
+
+</section>
+
+<!-- Task 32 -->
+
+<section>
+
+<h2>Task 32 - Two Column Grid</h2>
+
+<div class="grid32">
+
+<div class="box">Column 1</div>
+<div class="box">Column 2</div>
+
+</div>
+
+</section>
+
+<!-- Task 33 -->
+
+<section>
+
+<h2>Task 33 - Three Column Grid</h2>
+
+<div class="grid33">
+
+<div class="card">Card 1</div>
+<div class="card">Card 2</div>
+<div class="card">Card 3</div>
+<div class="card">Card 4</div>
+<div class="card">Card 5</div>
+<div class="card">Card 6</div>
+
+</div>
+
+</section>
+
+<!-- Task 34 -->
+
+<section>
+
+<h2>Task 34 - Four Column Grid</h2>
+
+<div class="grid34">
+
+<div class="product">1</div>
+<div class="product">2</div>
+<div class="product">3</div>
+<div class="product">4</div>
+<div class="product">5</div>
+<div class="product">6</div>
+<div class="product">7</div>
+<div class="product">8</div>
+
+</div>
+
+</section>
+
+<!-- Task 35 -->
+
+<section>
+
+<h2>Task 35 - Grid Gap</h2>
+
+<div class="grid35">
+
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+<div class="box">4</div>
+<div class="box">5</div>
+<div class="box">6</div>
+<div class="box">7</div>
+<div class="box">8</div>
+<div class="box">9</div>
+
+</div>
+
+</section>
+
+<!-- Task 36 -->
+
+<section>
+
+<h2>Task 36 - Different Column Sizes</h2>
+
+<div class="grid36">
+
+<div class="box">200px</div>
+<div class="box">1fr</div>
+<div class="box">300px</div>
+
+</div>
+
+</section>
+
+<!-- Task 37 -->
+
+<section>
+
+<h2>Task 37 - Fraction Units</h2>
+
+<div class="grid37">
+
+<div class="box">1fr</div>
+<div class="box">2fr</div>
+<div class="box">1fr</div>
+<div class="box">1fr</div>
+
+</div>
+
+</section>
+
+<!-- Task 38 -->
+
+<section>
+
+<h2>Task 38 - Grid Rows</h2>
+
+<div class="grid38">
+
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+
+<div class="box">4</div>
+<div class="box">5</div>
+<div class="box">6</div>
+
+<div class="box">7</div>
+<div class="box">8</div>
+<div class="box">9</div>
+
+</div>
+
+</section>
+
+<!-- Task 39 -->
+
+<section>
+
+<h2>Task 39 - Repeat Function</h2>
+
+<div class="grid39">
+
+<div class="card">1</div>
+<div class="card">2</div>
+<div class="card">3</div>
+<div class="card">4</div>
+<div class="card">5</div>
+<div class="card">6</div>
+<div class="card">7</div>
+<div class="card">8</div>
+<div class="card">9</div>
+<div class="card">10</div>
+<div class="card">11</div>
+<div class="card">12</div>
+
+</div>
+
+</section>
+
+<!-- Task 40 -->
+
+<section>
+
+<h2>Task 40 - Responsive Grid</h2>
+
+<div class="grid40">
+
+<div class="card">Card 1</div>
+<div class="card">Card 2</div>
+<div class="card">Card 3</div>
+<div class="card">Card 4</div>
+<div class="card">Card 5</div>
+<div class="card">Card 6</div>
+<div class="card">Card 7</div>
+<div class="card">Card 8</div>
+
+</div>
+
+</section>
+
+</body>
+</html>

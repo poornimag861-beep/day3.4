@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flexbox Tasks 11–20</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    padding:20px;
+}
+
+.section{
+    background:#fff;
+    padding:20px;
+    margin:25px 0;
+    border-radius:10px;
+    box-shadow:0 0 8px lightgray;
+}
+
+h1,h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+/* ---------- Task 11 ---------- */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#333;
+    color:white;
+    padding:15px 25px;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+}
+
+.login-btn{
+    background:royalblue;
+    color:white;
+    padding:10px 18px;
+    border:none;
+}
+
+/* ---------- Task 12 ---------- */
+
+.login-form{
+    display:flex;
+    flex-direction:column;
+    width:300px;
+    margin:auto;
+    gap:15px;
+}
+
+.login-form input,
+.login-form button{
+    padding:10px;
+}
+
+/* ---------- Task 13 ---------- */
+
+.profile-card{
+    width:250px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:15px;
+    padding:20px;
+    border:1px solid gray;
+}
+
+.profile-card img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+}
+
+/* ---------- Task 14 ---------- */
+
+.products{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+}
+
+.product{
+    width:200px;
+    border:1px solid gray;
+    padding:15px;
+    text-align:center;
+}
+
+.product img{
+    width:100%;
+}
+
+/* ---------- Task 15 ---------- */
+
+.equal-cards{
+    display:flex;
+    gap:20px;
+}
+
+.equal-card{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    border:1px solid gray;
+    padding:20px;
+}
+
+/* ---------- Task 16 ---------- */
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#222;
+    color:white;
+    padding:15px;
+}
+
+.menu{
+    display:flex;
+    gap:20px;
+}
+
+/* ---------- Task 17 ---------- */
+
+.layout{
+    display:flex;
+}
+
+.sidebar{
+    width:220px;
+    background:#444;
+    color:white;
+    padding:20px;
+}
+
+.main{
+    flex:1;
+    padding:20px;
+    background:#eee;
+}
+
+/* ---------- Task 18 ---------- */
+
+.two-column{
+    display:flex;
+    align-items:center;
+    gap:40px;
+}
+
+.two-column img{
+    width:300px;
+}
+
+/* ---------- Task 19 ---------- */
+
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:50px;
+}
+
+.hero img{
+    width:350px;
+}
+
+.hero-text{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+/* ---------- Task 20 ---------- */
+
+.footer{
+    display:flex;
+    justify-content:space-around;
+    background:#333;
+    color:white;
+    padding:30px;
+}
+
+.footer div{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+button{
+    background:royalblue;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Intermediate Flexbox Tasks (11–20)</h1>
+
+<!-- Task 11 -->
+<div class="section">
+<h2>Task 11 - Navigation Bar</h2>
+
+<div class="navbar">
+
+<div class="logo">LOGO</div>
+
+<div class="nav-links">
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Services</a>
+<a href="#">Contact</a>
+</div>
+
+<button class="login-btn">Login</button>
+
+</div>
+
+</div>
+
+<!-- Task 12 -->
+<div class="section">
+
+<h2>Task 12 - Login Form</h2>
+
+<form class="login-form">
+
+<input type="text" placeholder="Username">
+
+<input type="password" placeholder="Password">
+
+<button>Login</button>
+
+</form>
+
+</div>
+
+<!-- Task 13 -->
+<div class="section">
+
+<h2>Task 13 - Profile Card</h2>
+
+<div class="profile-card">
+
+<img src="https://via.placeholder.com/120" alt="Profile">
+
+<h3>John Doe</h3>
+
+<p>Full Stack Developer</p>
+
+<button>Contact</button>
+
+</div>
+
+</div>
+
+<!-- Task 14 -->
+<div class="section">
+
+<h2>Task 14 - Product Cards</h2>
+
+<div class="products">
+
+<div class="product">
+<img src="https://via.placeholder.com/180">
+<h3>Phone</h3>
+<p>₹20,000</p>
+<button>Buy</button>
+</div>
+
+<div class="product">
+<img src="https://via.placeholder.com/180">
+<h3>Laptop</h3>
+<p>₹55,000</p>
+<button>Buy</button>
+</div>
+
+<div class="product">
+<img src="https://via.placeholder.com/180">
+<h3>Watch</h3>
+<p>₹3,000</p>
+<button>Buy</button>
+</div>
+
+<div class="product">
+<img src="https://via.placeholder.com/180">
+<h3>Headphones</h3>
+<p>₹2,500</p>
+<button>Buy</button>
+</div>
+
+</div>
+
+</div>
+
+<!-- Task 15 -->
+<div class="section">
+
+<h2>Task 15 - Equal Height Cards</h2>
+
+<div class="equal-cards">
+
+<div class="equal-card">
+<h3>Card 1</h3>
+<p>Short text.</p>
+<button>Read</button>
+</div>
+
+<div class="equal-card">
+<h3>Card 2</h3>
+<p>This card contains a little more content to demonstrate equal height using Flexbox.</p>
+<button>Read</button>
+</div>
+
+<div class="equal-card">
+<h3>Card 3</h3>
+<p>This card contains a large amount of text. Flexbox ensures every card stretches to the same height regardless of the content size.</p>
+<button>Read</button>
+</div>
+
+</div>
+
+</div>
+
+<!-- Task 16 -->
+<div class="section">
+
+<h2>Task 16 - Header Layout</h2>
+
+<div class="header">
+
+<div>LOGO</div>
+
+<div class="menu">
+<span>Home</span>
+<span>About</span>
+<span>Services</span>
+</div>
+
+<button>Login</button>
+
+</div>
+
+</div>
+
+<!-- Task 17 -->
+<div class="section">
+
+<h2>Task 17 - Sidebar Layout</h2>
+
+<div class="layout">
+
+<div class="sidebar">
+<h3>Sidebar</h3>
+<p>Menu 1</p>
+<p>Menu 2</p>
+<p>Menu 3</p>
+</div>
+
+<div class="main">
+<h3>Main Content</h3>
+<p>This is the main content area.</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- Task 18 -->
+<div class="section">
+
+<h2>Task 18 - Two Column Layout</h2>
+
+<div class="two-column">
+
+<img src="https://via.placeholder.com/300x200">
+
+<div>
+
+<h2>About Our Company</h2>
+
+<p>
+This content is vertically centered beside the image using Flexbox.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Task 19 -->
+<div class="section">
+
+<h2>Task 19 - Hero Section</h2>
+
+<div class="hero">
+
+<img src="https://via.placeholder.com/350x250">
+
+<div class="hero-text">
+
+<h2>Welcome to Our Website</h2>
+
+<p>
+Build beautiful responsive layouts using CSS Flexbox.
+</p>
+
+<button>Get Started</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Task 20 -->
+<div class="section">
+
+<h2>Task 20 - Footer</h2>
+
+<div class="footer">
+
+<div>
+<h3>Company</h3>
+<p>About</p>
+<p>Careers</p>
+</div>
+
+<div>
+<h3>Products</h3>
+<p>Phone</p>
+<p>Laptop</p>
+</div>
+
+<div>
+<h3>Resources</h3>
+<p>Blog</p>
+<p>Help</p>
+</div>
+
+<div>
+<h3>Contact</h3>
+<p>Email</p>
+<p>Support</p>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

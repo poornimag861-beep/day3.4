@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beginner Flexbox Tasks 1-10</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    padding:20px;
+}
+
+h1,h2{
+    text-align:center;
+    margin:20px 0;
+}
+
+.section{
+    background:white;
+    margin:25px 0;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 8px lightgray;
+}
+
+.box{
+    width:70px;
+    height:70px;
+    background:steelblue;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    width:100px;
+    height:80px;
+    background:orange;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+button{
+    padding:10px 20px;
+}
+
+/* Task 1 */
+.flex-row{
+    display:flex;
+}
+
+/* Task 2 */
+.flex-column{
+    display:flex;
+    flex-direction:column;
+}
+
+/* Task 3 */
+.start{
+    display:flex;
+    justify-content:flex-start;
+}
+
+.center{
+    display:flex;
+    justify-content:center;
+}
+
+.end{
+    display:flex;
+    justify-content:flex-end;
+}
+
+/* Task 4 */
+.space-between{
+    display:flex;
+    justify-content:space-between;
+}
+
+/* Task 5 */
+.space-around{
+    display:flex;
+    justify-content:space-around;
+}
+
+/* Task 6 */
+.space-evenly{
+    display:flex;
+    justify-content:space-evenly;
+}
+
+/* Task 7 */
+.center-box{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:200px;
+    border:2px solid gray;
+}
+
+/* Task 8 */
+.row{
+    display:flex;
+}
+
+.row-reverse{
+    display:flex;
+    flex-direction:row-reverse;
+}
+
+.column{
+    display:flex;
+    flex-direction:column;
+}
+
+.column-reverse{
+    display:flex;
+    flex-direction:column-reverse;
+}
+
+/* Task 9 */
+.wrap{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+/* Task 10 */
+.gap-demo{
+    display:flex;
+    gap:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Beginner Flexbox Demonstration</h1>
+
+<!-- Task 1 -->
+<div class="section">
+<h2>Task 1 - Basic Flex Container</h2>
+
+<div class="flex-row">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+<div class="box">4</div>
+<div class="box">5</div>
+</div>
+
+</div>
+
+<!-- Task 2 -->
+<div class="section">
+<h2>Task 2 - Vertical Layout</h2>
+
+<div class="flex-column">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+<div class="box">4</div>
+<div class="box">5</div>
+</div>
+
+</div>
+
+<!-- Task 3 -->
+<div class="section">
+
+<h2>Task 3 - Horizontal Alignment</h2>
+
+<h3>flex-start</h3>
+
+<div class="start">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+<div class="box">4</div>
+</div>
+
+<br>
+
+<h3>center</h3>
+
+<div class="center">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+<div class="box">4</div>
+</div>
+
+<br>
+
+<h3>flex-end</h3>
+
+<div class="end">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+<div class="box">4</div>
+</div>
+
+</div>
+
+<!-- Task 4 -->
+<div class="section">
+
+<h2>Task 4 - Space Between</h2>
+
+<div class="space-between">
+<div class="box">Home</div>
+<div class="box">About</div>
+<div class="box">Services</div>
+<div class="box">Gallery</div>
+<div class="box">Contact</div>
+</div>
+
+</div>
+
+<!-- Task 5 -->
+<div class="section">
+
+<h2>Task 5 - Space Around</h2>
+
+<div class="space-around">
+<div class="card">Card 1</div>
+<div class="card">Card 2</div>
+<div class="card">Card 3</div>
+<div class="card">Card 4</div>
+</div>
+
+</div>
+
+<!-- Task 6 -->
+<div class="section">
+
+<h2>Task 6 - Space Evenly</h2>
+
+<div class="space-evenly">
+
+<button>One</button>
+<button>Two</button>
+<button>Three</button>
+<button>Four</button>
+<button>Five</button>
+
+</div>
+
+</div>
+
+<!-- Task 7 -->
+<div class="section">
+
+<h2>Task 7 - Center Box</h2>
+
+<div class="center-box">
+<div class="box">Center</div>
+</div>
+
+</div>
+
+<!-- Task 8 -->
+<div class="section">
+
+<h2>Task 8 - Flex Direction</h2>
+
+<h3>Row</h3>
+
+<div class="row">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+</div>
+
+<br>
+
+<h3>Row Reverse</h3>
+
+<div class="row-reverse">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+</div>
+
+<br>
+
+<h3>Column</h3>
+
+<div class="column">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+</div>
+
+<br>
+
+<h3>Column Reverse</h3>
+
+<div class="column-reverse">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+</div>
+
+</div>
+
+<!-- Task 9 -->
+<div class="section">
+
+<h2>Task 9 - Flex Wrap</h2>
+
+<div class="wrap">
+
+<div class="card">1</div>
+<div class="card">2</div>
+<div class="card">3</div>
+<div class="card">4</div>
+<div class="card">5</div>
+<div class="card">6</div>
+<div class="card">7</div>
+<div class="card">8</div>
+<div class="card">9</div>
+<div class="card">10</div>
+
+</div>
+
+</div>
+
+<!-- Task 10 -->
+<div class="section">
+
+<h2>Task 10 - Gap</h2>
+
+<div class="gap-demo">
+
+<div class="card">A</div>
+<div class="card">B</div>
+<div class="card">C</div>
+<div class="card">D</div>
+<div class="card">E</div>
+<div class="card">F</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

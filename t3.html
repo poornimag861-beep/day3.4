@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flexbox Tasks 21-30</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    padding:20px;
+}
+
+section{
+    background:#fff;
+    margin:30px 0;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 0 8px rgba(0,0,0,.2);
+}
+
+h2{
+    margin-bottom:15px;
+    color:#333;
+}
+
+.demo{
+    display:flex;
+    border:2px solid #333;
+    padding:10px;
+    margin-top:10px;
+}
+
+.box,.card,.member{
+    background:skyblue;
+    padding:20px;
+    margin:5px;
+    text-align:center;
+    border-radius:5px;
+}
+
+/*------------------Task 21----------------*/
+.grow .box{
+    flex-grow:1;
+}
+.grow .box:nth-child(2){
+    flex-grow:3;
+    background:orange;
+}
+
+/*------------------Task 22----------------*/
+.shrink{
+    width:450px;
+}
+.shrink .box{
+    width:200px;
+}
+.shrink .box:nth-child(1){
+    flex-shrink:1;
+}
+.shrink .box:nth-child(2){
+    flex-shrink:3;
+    background:tomato;
+}
+.shrink .box:nth-child(3){
+    flex-shrink:0;
+    background:lightgreen;
+}
+
+/*------------------Task 23----------------*/
+.basis .card:nth-child(1){
+    flex-basis:100px;
+}
+.basis .card:nth-child(2){
+    flex-basis:200px;
+}
+.basis .card:nth-child(3){
+    flex-basis:300px;
+}
+
+/*------------------Task 24----------------*/
+.order .card:nth-child(1){order:3;}
+.order .card:nth-child(2){order:1;}
+.order .card:nth-child(3){order:5;}
+.order .card:nth-child(4){order:2;}
+.order .card:nth-child(5){order:4;}
+
+/*------------------Task 25----------------*/
+.align-items-demo{
+    height:200px;
+    align-items:center;
+/* Try:
+align-items:stretch;
+align-items:flex-start;
+align-items:center;
+align-items:flex-end;
+*/
+}
+
+.align-items-demo .box:nth-child(1){height:50px;}
+.align-items-demo .box:nth-child(2){height:100px;}
+.align-items-demo .box:nth-child(3){height:150px;}
+
+/*------------------Task 26----------------*/
+.align-self-demo{
+    height:200px;
+    align-items:flex-start;
+}
+.special{
+    align-self:flex-end;
+    background:orange;
+}
+
+/*------------------Task 27----------------*/
+.navbar{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    background:#333;
+    padding:15px;
+}
+.navbar a{
+    color:#fff;
+    text-decoration:none;
+    padding:10px 15px;
+    background:#555;
+    border-radius:5px;
+}
+
+/*------------------Task 28----------------*/
+.pricing{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+.price-card{
+    width:200px;
+    background:white;
+    border:1px solid #ccc;
+    padding:20px;
+    text-align:center;
+    border-radius:8px;
+}
+.price{
+    font-size:28px;
+    color:green;
+    margin:15px 0;
+}
+
+/*------------------Task 29----------------*/
+.team{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+.member{
+    width:170px;
+}
+
+/*------------------Task 30----------------*/
+.dashboard{
+    border:2px solid #000;
+}
+
+.header,.footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+.content{
+    display:flex;
+    min-height:300px;
+}
+
+.sidebar{
+    width:200px;
+    background:#ddd;
+    padding:20px;
+}
+
+.main{
+    flex:1;
+    padding:20px;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.cards .card{
+    width:150px;
+    height:100px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Task 21 -->
+<section>
+<h2>Task 21 - flex-grow</h2>
+
+<div class="demo grow">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+</div>
+
+</section>
+
+<!-- Task 22 -->
+<section>
+<h2>Task 22 - flex-shrink</h2>
+
+<div class="demo shrink">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+</div>
+
+</section>
+
+<!-- Task 23 -->
+<section>
+<h2>Task 23 - flex-basis</h2>
+
+<div class="demo basis">
+<div class="card">100px</div>
+<div class="card">200px</div>
+<div class="card">300px</div>
+</div>
+
+</section>
+
+<!-- Task 24 -->
+<section>
+<h2>Task 24 - order</h2>
+
+<div class="demo order">
+<div class="card">1</div>
+<div class="card">2</div>
+<div class="card">3</div>
+<div class="card">4</div>
+<div class="card">5</div>
+</div>
+
+</section>
+
+<!-- Task 25 -->
+<section>
+<h2>Task 25 - align-items</h2>
+
+<div class="demo align-items-demo">
+<div class="box">A</div>
+<div class="box">B</div>
+<div class="box">C</div>
+</div>
+
+</section>
+
+<!-- Task 26 -->
+<section>
+<h2>Task 26 - align-self</h2>
+
+<div class="demo align-self-demo">
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box special">3</div>
+<div class="box">4</div>
+<div class="box">5</div>
+</div>
+
+</section>
+
+<!-- Task 27 -->
+<section>
+<h2>Task 27 - Responsive Navigation</h2>
+
+<nav class="navbar">
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Services</a>
+<a href="#">Gallery</a>
+<a href="#">Blog</a>
+<a href="#">Contact</a>
+</nav>
+
+</section>
+
+<!-- Task 28 -->
+<section>
+<h2>Task 28 - Pricing Cards</h2>
+
+<div class="pricing">
+
+<div class="price-card">
+<h3>Basic</h3>
+<p class="price">₹499</p>
+</div>
+
+<div class="price-card">
+<h3>Pro</h3>
+<p class="price">₹999</p>
+</div>
+
+<div class="price-card">
+<h3>Premium</h3>
+<p class="price">₹1499</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Task 29 -->
+<section>
+<h2>Task 29 - Team Members</h2>
+
+<div class="team">
+<div class="member">Member 1</div>
+<div class="member">Member 2</div>
+<div class="member">Member 3</div>
+<div class="member">Member 4</div>
+<div class="member">Member 5</div>
+<div class="member">Member 6</div>
+</div>
+
+</section>
+
+<!-- Task 30 -->
+<section>
+<h2>Task 30 - Dashboard Layout</h2>
+
+<div class="dashboard">
+
+<div class="header">Header</div>
+
+<div class="content">
+
+<div class="sidebar">
+<h3>Sidebar</h3>
+</div>
+
+<div class="main">
+<h3>Main Content</h3>
+
+<div class="cards">
+<div class="card">Card 1</div>
+<div class="card">Card 2</div>
+<div class="card">Card 3</div>
+<div class="card">Card 4</div>
+</div>
+
+</div>
+
+</div>
+
+<div class="footer">Footer</div>
+
+</div>
+
+</section>
+
+</body>
+</html>
